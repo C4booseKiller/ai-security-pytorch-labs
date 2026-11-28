@@ -1,0 +1,17 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# MNIST downloads itself on first run
+data/
+
+# Trained models and large caches live in the GitHub release, not in git
+ckpt/
+*.pt
+*.zip
+
+# Run artifacts
+*.lock
+*.log
+.DS_Store
